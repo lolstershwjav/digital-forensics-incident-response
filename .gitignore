@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+out/
+private/
+*.evtx
+*.pcap*
+*.mem
+*.raw

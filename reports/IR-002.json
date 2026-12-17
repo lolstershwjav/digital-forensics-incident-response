@@ -1,0 +1,80 @@
+{
+  "case": "IR-002",
+  "title": "Suspicious PowerShell activity",
+  "evidence_verified": 2,
+  "event_count": 6,
+  "hosts": [
+    "win-02"
+  ],
+  "users": [
+    "casey"
+  ],
+  "indicator_candidates": {
+    "ips": [
+      "198.51.100.22"
+    ],
+    "domains": []
+  },
+  "timeline": [
+    {
+      "timestamp": "2026-01-12T14:00:00+00:00",
+      "source": "endpoint",
+      "host": "win-02",
+      "user": "casey",
+      "action": "process",
+      "detail": "Office child PowerShell observation",
+      "ip": null,
+      "evidence": "IR-002-E01:3"
+    },
+    {
+      "timestamp": "2026-01-12T14:01:00+00:00",
+      "source": "script",
+      "host": "win-02",
+      "user": "casey",
+      "action": "script_log",
+      "detail": "Script content unavailable",
+      "ip": null,
+      "evidence": "IR-002-E01:2"
+    },
+    {
+      "timestamp": "2026-01-12T14:02:00+00:00",
+      "source": "network",
+      "host": "win-02",
+      "user": "casey",
+      "action": "connect",
+      "detail": "PowerShell connection observed",
+      "ip": "198.51.100.22",
+      "evidence": "IR-002-E01:1"
+    },
+    {
+      "timestamp": "2026-01-12T14:03:00+00:00",
+      "source": "endpoint",
+      "host": "win-02",
+      "user": "casey",
+      "action": "file_write",
+      "detail": "Fictional temp output file",
+      "ip": null,
+      "evidence": "IR-002-E02:3"
+    },
+    {
+      "timestamp": "2026-01-12T14:04:00+00:00",
+      "source": "analyst",
+      "host": "win-02",
+      "user": "casey",
+      "action": "ticket",
+      "detail": "No change record found",
+      "ip": null,
+      "evidence": "IR-002-E02:2"
+    },
+    {
+      "timestamp": "2026-01-12T14:05:00+00:00",
+      "source": "endpoint",
+      "host": "win-02",
+      "user": "casey",
+      "action": "process_exit",
+      "detail": "Observed process exited",
+      "ip": null,
+      "evidence": "IR-002-E02:1"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "case": "IR-004",
+  "title": "Suspected unauthorized transfer",
+  "evidence_verified": 2,
+  "event_count": 6,
+  "hosts": [
+    "linux-02"
+  ],
+  "users": [
+    "riley"
+  ],
+  "indicator_candidates": {
+    "ips": [
+      "203.0.113.45"
+    ],
+    "domains": []
+  },
+  "timeline": [
+    {
+      "timestamp": "2026-01-14T14:00:00+00:00",
+      "source": "endpoint",
+      "host": "linux-02",
+      "user": "riley",
+      "action": "file_read",
+      "detail": "Read synthetic report.csv",
+      "ip": null,
+      "evidence": "IR-004-E01:3"
+    },
+    {
+      "timestamp": "2026-01-14T14:01:00+00:00",
+      "source": "endpoint",
+      "host": "linux-02",
+      "user": "riley",
+      "action": "process",
+      "detail": "File transfer tool observed",
+      "ip": null,
+      "evidence": "IR-004-E01:2"
+    },
+    {
+      "timestamp": "2026-01-14T14:02:00+00:00",
+      "source": "network",
+      "host": "linux-02",
+      "user": "riley",
+      "action": "connect",
+      "detail": "Connection to documentation-range address",
+      "ip": "203.0.113.45",
+      "evidence": "IR-004-E01:1"
+    },
+    {
+      "timestamp": "2026-01-14T14:03:00+00:00",
+      "source": "network",
+      "host": "linux-02",
+      "user": "riley",
+      "action": "flow_summary",
+      "detail": "Outbound 125000 bytes; payload not captured",
+      "ip": "203.0.113.45",
+      "evidence": "IR-004-E02:3"
+    },
+    {
+      "timestamp": "2026-01-14T14:04:00+00:00",
+      "source": "analyst",
+      "host": "linux-02",
+      "user": "riley",
+      "action": "ticket",
+      "detail": "Destination ownership unknown",
+      "ip": null,
+      "evidence": "IR-004-E02:2"
+    },
+    {
+      "timestamp": "2026-01-14T14:05:00+00:00",
+      "source": "endpoint",
+      "host": "linux-02",
+      "user": "riley",
+      "action": "process_exit",
+      "detail": "Transfer tool exited",
+      "ip": null,
+      "evidence": "IR-004-E02:1"
+    }
+  ]
+}

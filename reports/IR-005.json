@@ -1,0 +1,96 @@
+{
+  "case": "IR-005",
+  "title": "Suspicious email investigation",
+  "evidence_verified": 3,
+  "event_count": 7,
+  "hosts": [
+    "win-03"
+  ],
+  "users": [
+    "morgan",
+    "morgan@example.invalid"
+  ],
+  "indicator_candidates": {
+    "ips": [
+      "192.0.2.25"
+    ],
+    "domains": [
+      "account-review.example.invalid"
+    ]
+  },
+  "timeline": [
+    {
+      "timestamp": "2026-01-15T13:59:00+00:00",
+      "source": "email",
+      "host": "",
+      "user": "morgan@example.invalid",
+      "action": "message_received",
+      "detail": "From alerts@example.invalid; subject Fictional account notice",
+      "ip": null,
+      "domains": [
+        "account-review.example.invalid"
+      ],
+      "evidence": "IR-005-E03"
+    },
+    {
+      "timestamp": "2026-01-15T14:00:00+00:00",
+      "source": "mail",
+      "host": "win-03",
+      "user": "morgan",
+      "action": "delivery",
+      "detail": "Fictional message accepted",
+      "ip": "192.0.2.25",
+      "evidence": "IR-005-E01:3"
+    },
+    {
+      "timestamp": "2026-01-15T14:01:00+00:00",
+      "source": "mail",
+      "host": "win-03",
+      "user": "morgan",
+      "action": "report",
+      "detail": "Employee reported message",
+      "ip": null,
+      "evidence": "IR-005-E01:2"
+    },
+    {
+      "timestamp": "2026-01-15T14:02:00+00:00",
+      "source": "endpoint",
+      "host": "win-03",
+      "user": "morgan",
+      "action": "browser",
+      "detail": "No browser attribution available",
+      "ip": null,
+      "evidence": "IR-005-E01:1"
+    },
+    {
+      "timestamp": "2026-01-15T14:03:00+00:00",
+      "source": "network",
+      "host": "win-03",
+      "user": "morgan",
+      "action": "dns_query",
+      "detail": "DNS summary unavailable",
+      "ip": null,
+      "evidence": "IR-005-E02:3"
+    },
+    {
+      "timestamp": "2026-01-15T14:04:00+00:00",
+      "source": "analyst",
+      "host": "win-03",
+      "user": "morgan",
+      "action": "quarantine_review",
+      "detail": "Requested mail-team review",
+      "ip": null,
+      "evidence": "IR-005-E02:2"
+    },
+    {
+      "timestamp": "2026-01-15T14:05:00+00:00",
+      "source": "analyst",
+      "host": "win-03",
+      "user": "morgan",
+      "action": "ticket",
+      "detail": "No verified credential submission",
+      "ip": null,
+      "evidence": "IR-005-E02:1"
+    }
+  ]
+}

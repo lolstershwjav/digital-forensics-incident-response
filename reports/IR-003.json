@@ -1,0 +1,80 @@
+{
+  "case": "IR-003",
+  "title": "Unauthorized privilege change",
+  "evidence_verified": 2,
+  "event_count": 6,
+  "hosts": [
+    "linux-01"
+  ],
+  "users": [
+    "jordan"
+  ],
+  "indicator_candidates": {
+    "ips": [
+      "192.0.2.13"
+    ],
+    "domains": []
+  },
+  "timeline": [
+    {
+      "timestamp": "2026-01-13T14:00:00+00:00",
+      "source": "auth",
+      "host": "linux-01",
+      "user": "jordan",
+      "action": "success",
+      "detail": "Authorized account logged in",
+      "ip": "192.0.2.13",
+      "evidence": "IR-003-E01:3"
+    },
+    {
+      "timestamp": "2026-01-13T14:01:00+00:00",
+      "source": "auth",
+      "host": "linux-01",
+      "user": "jordan",
+      "action": "group_change",
+      "detail": "Account added to sudo group",
+      "ip": null,
+      "evidence": "IR-003-E01:2"
+    },
+    {
+      "timestamp": "2026-01-13T14:02:00+00:00",
+      "source": "fim",
+      "host": "linux-01",
+      "user": "jordan",
+      "action": "modify",
+      "detail": "Identity group file changed",
+      "ip": null,
+      "evidence": "IR-003-E01:1"
+    },
+    {
+      "timestamp": "2026-01-13T14:03:00+00:00",
+      "source": "auth",
+      "host": "linux-01",
+      "user": "jordan",
+      "action": "sudo",
+      "detail": "Privilege use observed",
+      "ip": null,
+      "evidence": "IR-003-E02:3"
+    },
+    {
+      "timestamp": "2026-01-13T14:04:00+00:00",
+      "source": "analyst",
+      "host": "linux-01",
+      "user": "jordan",
+      "action": "ticket",
+      "detail": "Administrator authorization missing",
+      "ip": null,
+      "evidence": "IR-003-E02:2"
+    },
+    {
+      "timestamp": "2026-01-13T14:05:00+00:00",
+      "source": "auth",
+      "host": "linux-01",
+      "user": "jordan",
+      "action": "review",
+      "detail": "Membership removed in fictional response",
+      "ip": null,
+      "evidence": "IR-003-E02:1"
+    }
+  ]
+}

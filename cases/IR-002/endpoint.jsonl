@@ -1,0 +1,3 @@
+{"action": "connect", "detail": "PowerShell connection observed", "host": "win-02", "ip": "198.51.100.22", "source": "network", "timestamp": "2026-01-12T09:02:00-05:00", "user": "casey"}
+{"action": "script_log", "detail": "Script content unavailable", "host": "win-02", "ip": "", "source": "script", "timestamp": "2026-01-12T09:01:00-05:00", "user": "casey"}
+{"action": "process", "detail": "Office child PowerShell observation", "host": "win-02", "ip": "", "source": "endpoint", "timestamp": "2026-01-12T09:00:00-05:00", "user": "casey"}

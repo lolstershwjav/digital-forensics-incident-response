@@ -1,0 +1,21 @@
+{
+  "case": "IR-004",
+  "title": "Suspected unauthorized transfer",
+  "collection": "Synthetic fixture generation; no real custody implied",
+  "evidence": [
+    {
+      "id": "IR-004-E01",
+      "path": "endpoint.jsonl",
+      "format": "jsonl",
+      "bytes": 547,
+      "sha256": "ed3875b8db3d4bf78f8840f5c596fcf29a9a8fb90694438d110f4a7310e6a757"
+    },
+    {
+      "id": "IR-004-E02",
+      "path": "followup.jsonl",
+      "format": "jsonl",
+      "bytes": 552,
+      "sha256": "7e26020bf53c961da9969e1d5de8edd839bf23772d03ec982063af8a559a3f08"
+    }
+  ]
+}

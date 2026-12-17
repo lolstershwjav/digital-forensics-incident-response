@@ -1,0 +1,3 @@
+{"action": "process", "detail": "New session process", "host": "win-01", "ip": "", "source": "endpoint", "timestamp": "2026-01-11T09:02:00-05:00", "user": "alex"}
+{"action": "success", "detail": "Interactive authentication", "host": "win-01", "ip": "192.0.2.10", "source": "auth", "timestamp": "2026-01-11T09:01:00-05:00", "user": "alex"}
+{"action": "failure", "detail": "Several failed attempts", "host": "win-01", "ip": "192.0.2.10", "source": "auth", "timestamp": "2026-01-11T09:00:00-05:00", "user": "alex"}

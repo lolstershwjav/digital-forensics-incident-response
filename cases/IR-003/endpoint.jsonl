@@ -1,0 +1,3 @@
+{"action": "modify", "detail": "Identity group file changed", "host": "linux-01", "ip": "", "source": "fim", "timestamp": "2026-01-13T09:02:00-05:00", "user": "jordan"}
+{"action": "group_change", "detail": "Account added to sudo group", "host": "linux-01", "ip": "", "source": "auth", "timestamp": "2026-01-13T09:01:00-05:00", "user": "jordan"}
+{"action": "success", "detail": "Authorized account logged in", "host": "linux-01", "ip": "192.0.2.13", "source": "auth", "timestamp": "2026-01-13T09:00:00-05:00", "user": "jordan"}

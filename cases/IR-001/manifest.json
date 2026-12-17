@@ -1,0 +1,21 @@
+{
+  "case": "IR-001",
+  "title": "Suspected compromised account",
+  "collection": "Synthetic fixture generation; no real custody implied",
+  "evidence": [
+    {
+      "id": "IR-001-E01",
+      "path": "endpoint.jsonl",
+      "format": "jsonl",
+      "bytes": 512,
+      "sha256": "f032589e9d65be3cd1c170b010072c34a6e7a44c8b403e9c3c5d3f5ef24b6c97"
+    },
+    {
+      "id": "IR-001-E02",
+      "path": "followup.jsonl",
+      "format": "jsonl",
+      "bytes": 515,
+      "sha256": "07b744fabed332ddb1cc1c73664f119f2675a1aee66d850482f4605f48084fdd"
+    }
+  ]
+}

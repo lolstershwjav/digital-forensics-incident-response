@@ -1,0 +1,21 @@
+{
+  "case": "IR-002",
+  "title": "Suspicious PowerShell activity",
+  "collection": "Synthetic fixture generation; no real custody implied",
+  "evidence": [
+    {
+      "id": "IR-002-E01",
+      "path": "endpoint.jsonl",
+      "format": "jsonl",
+      "bytes": 539,
+      "sha256": "ae2e4109a18c879196106bacab72c9ca40552c2727c892e01682286c55648a4a"
+    },
+    {
+      "id": "IR-002-E02",
+      "path": "followup.jsonl",
+      "format": "jsonl",
+      "bytes": 512,
+      "sha256": "06b5f68a3f8a33c38894c3ad951a43ca11217d0cb917b0057f84c267f85e99d0"
+    }
+  ]
+}

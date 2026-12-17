@@ -1,0 +1,3 @@
+{"action": "process_exit", "detail": "Transfer tool exited", "host": "linux-02", "ip": "", "source": "endpoint", "timestamp": "2026-01-14T09:05:00-05:00", "user": "riley"}
+{"action": "ticket", "detail": "Destination ownership unknown", "host": "linux-02", "ip": "", "source": "analyst", "timestamp": "2026-01-14T09:04:00-05:00", "user": "riley"}
+{"action": "flow_summary", "detail": "Outbound 125000 bytes; payload not captured", "host": "linux-02", "ip": "203.0.113.45", "source": "network", "timestamp": "2026-01-14T09:03:00-05:00", "user": "riley"}

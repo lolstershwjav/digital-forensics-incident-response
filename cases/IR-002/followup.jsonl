@@ -1,0 +1,3 @@
+{"action": "process_exit", "detail": "Observed process exited", "host": "win-02", "ip": "", "source": "endpoint", "timestamp": "2026-01-12T09:05:00-05:00", "user": "casey"}
+{"action": "ticket", "detail": "No change record found", "host": "win-02", "ip": "", "source": "analyst", "timestamp": "2026-01-12T09:04:00-05:00", "user": "casey"}
+{"action": "file_write", "detail": "Fictional temp output file", "host": "win-02", "ip": "", "source": "endpoint", "timestamp": "2026-01-12T09:03:00-05:00", "user": "casey"}

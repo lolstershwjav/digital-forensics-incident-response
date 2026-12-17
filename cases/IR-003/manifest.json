@@ -1,0 +1,21 @@
+{
+  "case": "IR-003",
+  "title": "Unauthorized privilege change",
+  "collection": "Synthetic fixture generation; no real custody implied",
+  "evidence": [
+    {
+      "id": "IR-003-E01",
+      "path": "endpoint.jsonl",
+      "format": "jsonl",
+      "bytes": 527,
+      "sha256": "6ecbc691da289f445cacdf4f93057d7108fd803717f45625fd01bc9005850e9f"
+    },
+    {
+      "id": "IR-003-E02",
+      "path": "followup.jsonl",
+      "format": "jsonl",
+      "bytes": 527,
+      "sha256": "1cd3c7e62e341b82d1cdbe2da429f1a13c980dceee31d106f173832adfecfc57"
+    }
+  ]
+}

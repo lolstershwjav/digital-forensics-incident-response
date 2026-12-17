@@ -1,0 +1,28 @@
+{
+  "case": "IR-005",
+  "title": "Suspicious email investigation",
+  "collection": "Synthetic fixture generation; no real custody implied",
+  "evidence": [
+    {
+      "id": "IR-005-E01",
+      "path": "endpoint.jsonl",
+      "format": "jsonl",
+      "bytes": 523,
+      "sha256": "cc24b691efb69ab5b280f0452f9834cd3657ea9a19759b4d53d76d24c9b59a54"
+    },
+    {
+      "id": "IR-005-E02",
+      "path": "followup.jsonl",
+      "format": "jsonl",
+      "bytes": 528,
+      "sha256": "b7836e771d5f2cf0dfed3e935e2c1e0c5f1e6e0627d6dfcfc1054e400c6f2b1d"
+    },
+    {
+      "id": "IR-005-E03",
+      "path": "message.eml",
+      "format": "eml",
+      "bytes": 248,
+      "sha256": "5d8e4987c8f1d915b16535528f2fb48e7dbeaa669b3dcc84fe0d3b3e96b51f6f"
+    }
+  ]
+}

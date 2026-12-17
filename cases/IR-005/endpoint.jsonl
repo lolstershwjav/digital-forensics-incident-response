@@ -1,0 +1,3 @@
+{"action": "browser", "detail": "No browser attribution available", "host": "win-03", "ip": "", "source": "endpoint", "timestamp": "2026-01-15T09:02:00-05:00", "user": "morgan"}
+{"action": "report", "detail": "Employee reported message", "host": "win-03", "ip": "", "source": "mail", "timestamp": "2026-01-15T09:01:00-05:00", "user": "morgan"}
+{"action": "delivery", "detail": "Fictional message accepted", "host": "win-03", "ip": "192.0.2.25", "source": "mail", "timestamp": "2026-01-15T09:00:00-05:00", "user": "morgan"}

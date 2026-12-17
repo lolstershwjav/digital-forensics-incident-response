@@ -1,0 +1,3 @@
+{"action": "ticket", "detail": "No verified credential submission", "host": "win-03", "ip": "", "source": "analyst", "timestamp": "2026-01-15T09:05:00-05:00", "user": "morgan"}
+{"action": "quarantine_review", "detail": "Requested mail-team review", "host": "win-03", "ip": "", "source": "analyst", "timestamp": "2026-01-15T09:04:00-05:00", "user": "morgan"}
+{"action": "dns_query", "detail": "DNS summary unavailable", "host": "win-03", "ip": "", "source": "network", "timestamp": "2026-01-15T09:03:00-05:00", "user": "morgan"}
